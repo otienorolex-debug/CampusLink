@@ -3,7 +3,7 @@ import { Home, Users, PlusCircle, Briefcase, User } from 'lucide-react'
 
 const items = [
   { to: '/', label: 'Home', icon: Home },
-  { to: '/connect', label: 'Connect', icon: Users },
+  { to: '/discover', label: 'Discover', icon: Users },
   { to: '/post', label: 'Post', icon: PlusCircle },
   { to: '/opportunities', label: 'Jobs', icon: Briefcase },
   { to: '/me', label: 'Me', icon: User },
